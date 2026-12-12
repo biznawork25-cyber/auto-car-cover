@@ -6,5 +6,8 @@
 void initRemote();
 void handleRemoteCommands();
 void sendStatusToRemote();
+void sendSensorValuesToRemote();
+void sendBatteryStatusToRemote();
+void sendConfigToRemote();
 
 #endif

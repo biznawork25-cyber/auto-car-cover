@@ -7,5 +7,9 @@ void initSensors();
 bool isRaining();
 bool isStrongSun();
 void printSensorValues();
+float getRainValue();
+float getUVValue();
+bool isBatteryLow();
+bool isBatteryCritical();
 
 #endif
