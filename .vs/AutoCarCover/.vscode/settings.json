@@ -1,0 +1,10 @@
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/src"
+    ],
+    "C_Cpp.default.configurationProvider": "platformio.platformio-ide",
+    "files.associations": {
+        "*.ino": "cpp"
+    }
+}
