@@ -1,0 +1,38 @@
+# Visual Studio
+.vs/
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Arduino
+*.ino.elf
+*.ino.hex
+*.ino.bin
+*.ino.eep
+*.ino.with_bootloader.bin
+*.ino.with_bootloader.elf
+*.ino.standard.hex
+*.ino.standard.elf
+
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.exp
+*.pdb
+
+# IDE
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
